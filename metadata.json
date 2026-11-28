@@ -1,0 +1,6 @@
+{
+  "name": "جوالي",
+  "description": "تطبيق جوالي — رفيق الهاتف الذكي والأدوات اليومية للأندرويد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
